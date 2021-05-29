@@ -9,7 +9,7 @@
 * [Workflow Future Example](#workflow-future-example)
 * [General Example](#general-example)
 
-## Binder Exampls
+## Binder Examples
 
 * [entangle.examples.example](http://binder)
 
