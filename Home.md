@@ -4,7 +4,7 @@ Entangle intends to be a lightweight, multi-functional parallel workflow framewo
 
 #### How Does Entangle Compare to Other Parallel Compute Frameworks?
 
-Entangle tries to find a niche that isn't already occupied by an established framework like [Dask](https://dask.org/) or [Parsl](https://parsl-project.org/). So let's look at the key differences.
+Entangle tries to find a niche that isn't already occupied by an established framework like [Dask](https://dask.org/) or [Parsl](https://parsl-project.org/). So let's look at some of the key differences.
 
 ***Dask***
 
