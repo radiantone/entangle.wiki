@@ -6,7 +6,7 @@ Entangle intends to be a lightweight, multi-functional parallel workflow framewo
 
 Entangle tries to find a niche that isn't already occupied by an established framework like [Dask](https://dask.org/) or [Parsl](https://parsl-project.org/). So let's look at the key differences.
 
-*Dask*
+***Dask***
 
 Dask is a great parallel compute framework for python! It is designed to run on established infrastructure where you are able to set up dask servers on them. Dask uses a client/server approach to distributed computation which requires open ports, firewall rules, etc.
 
