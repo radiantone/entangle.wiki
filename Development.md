@@ -4,8 +4,6 @@ Other developmental needs right now, include:
 
 1. Retry logic (underway)
 2. Better error handling and reporting for ssh tasks
-3. Dataflow decorator does not currently work with ssh, thus disributed dataflows are broken until this is fixed. 
-   ssh scheduler example works fine with workflows though.
 4. Support for various @aws decorators
 5. Support for database decorators e.g. @mysql, @mongo etc
 6. Batch Support with workflow and dataflows
